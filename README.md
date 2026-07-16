@@ -26,14 +26,16 @@ pip install pyautogui
 
 1. **Clonar ou baixar** este repositório.
 2. Na pasta raiz do projeto, crie um arquivo chamado **`.env`** (você pode copiar o modelo do arquivo `.env.example`).
-3. Preencha o `.env` com suas credenciais de login:
+3. Preencha o `.env` com suas credenciais de login e a URL do sistema:
 
 ```env
 EMAIL=seu_email@email.com.br
 PASSWORD=sua_senha_aqui
+URL=http://seu_sistema_web_aqui.com
 ```
 
 > ⚠️ **Atenção**: O arquivo `.env` já está no `.gitignore` e **nunca** deve ser commitado ou compartilhado publicamente no GitHub.
+
 
 ---
 
@@ -65,4 +67,4 @@ python main.py
 Desenvolvido por **Mohandas de Albuquerque**
 - GitHub: [@Mohandasl23](https://github.com/Mohandasl23)
 - LinkedIn: [Mohandas de Albuquerque](https://www.linkedin.com/in/seu-usuario/)
-- E-mail: mohandasdealbuquerque@gmail.com
+

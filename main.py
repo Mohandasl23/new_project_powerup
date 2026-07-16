@@ -22,6 +22,7 @@ def obter_credencial(chave, padrao=""):
 
 EMAIL = obter_credencial("EMAIL", "seu_email@email.com.br")
 PASSWORD = obter_credencial("PASSWORD", "sua_senha_aqui")
+URL = obter_credencial("URL", "http://seu-url-aqui.com")
 
 pyautogui.PAUSE = 0.6
 # # pegar a posição do mouse
@@ -35,7 +36,7 @@ pyautogui.write("chrome")
 time.sleep(1)
 pyautogui.press("enter")
 time.sleep(1)
-pyautogui.write("http://selladm.dyndns.org:5500/condominioweb/default.aspx")
+pyautogui.write(URL)
 time.sleep(1)
 pyautogui.press("enter")
 time.sleep(1)
