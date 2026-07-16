@@ -1,0 +1,7 @@
+# Ignorar o arquivo de variáveis de ambiente com credenciais confidenciais
+.env
+
+# Ignorar pastas virtuais do python se houver
+.venv/
+__pycache__/
+*.pyc
